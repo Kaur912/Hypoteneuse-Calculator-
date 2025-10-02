@@ -1,0 +1,14 @@
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\bin\Debug\net8.0\Hypoteneuse Calculator.exe
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\bin\Debug\net8.0\Hypoteneuse Calculator.deps.json
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\bin\Debug\net8.0\Hypoteneuse Calculator.runtimeconfig.json
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\bin\Debug\net8.0\Hypoteneuse Calculator.dll
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\bin\Debug\net8.0\Hypoteneuse Calculator.pdb
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\obj\Debug\net8.0\Hypoteneuse Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\obj\Debug\net8.0\Hypoteneuse Calculator.AssemblyInfoInputs.cache
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\obj\Debug\net8.0\Hypoteneuse Calculator.AssemblyInfo.cs
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\obj\Debug\net8.0\Hypoteneuse Calculator.csproj.CoreCompileInputs.cache
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\obj\Debug\net8.0\Hypoteneuse Calculator.dll
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\obj\Debug\net8.0\refint\Hypoteneuse Calculator.dll
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\obj\Debug\net8.0\Hypoteneuse Calculator.pdb
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\obj\Debug\net8.0\Hypoteneuse Calculator.genruntimeconfig.cache
+C:\Users\0498k\OneDrive\Desktop\Bro Code\Hypoteneuse Calculator\Hypoteneuse Calculator\obj\Debug\net8.0\ref\Hypoteneuse Calculator.dll
